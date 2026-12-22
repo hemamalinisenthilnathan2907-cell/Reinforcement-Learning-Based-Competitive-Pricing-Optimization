@@ -92,42 +92,6 @@ The project generates the following visualizations:
 - Delivery Fee Learning Graph
 - Fixed Pricing vs RL-Based Pricing Graph
 
-## How to Run the Project
-
-### 1. Clone the Repository
-
-```bash
-git clone <your-repository-url>
-```
-
-### 2. Navigate to the Project Folder
-
-```bash
-cd Competitive_Pricing_RL
-```
-
-### 3. Install Required Libraries
-
-```bash
-pip install numpy pandas matplotlib seaborn jupyter ipykernel
-```
-
-### 4. Open Jupyter Notebook
-
-```bash
-jupyter notebook
-```
-
-### 5. Run the Notebook
-
-Open `Competitive_Pricing_Optimization.ipynb` and execute all cells sequentially.
-
-## Expected Outcome
-
-The project demonstrates how two competing food delivery platforms can use Reinforcement Learning to learn pricing strategies.
-
-It compares the rewards and profits of both platforms and evaluates their learned delivery fee strategies in a simulated competitive market.
-
 ## Conclusion
 
 This project demonstrates the application of Reinforcement Learning in competitive pricing optimization. The Q-Learning algorithm enables both platforms to learn pricing decisions through repeated interactions and evaluate their performance in a simulated market environment.
